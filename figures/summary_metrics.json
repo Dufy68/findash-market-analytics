@@ -1,0 +1,50 @@
+[
+  {
+    "index": "DAX",
+    "observations": 1860,
+    "cum_return_pct": 236.07,
+    "ann_return_pct": 17.86,
+    "ann_vol_pct": 16.32,
+    "sharpe": 1.09,
+    "max_dd_pct": -22.62,
+    "var95_pct": -1.57,
+    "cvar95_pct": -2.33,
+    "volatile_days": 101
+  },
+  {
+    "index": "SMI",
+    "observations": 1860,
+    "cum_return_pct": 357.44,
+    "ann_return_pct": 22.89,
+    "ann_vol_pct": 14.66,
+    "sharpe": 1.56,
+    "max_dd_pct": -22.91,
+    "var95_pct": -1.39,
+    "cvar95_pct": -2.12,
+    "volatile_days": 80
+  },
+  {
+    "index": "CAC",
+    "observations": 1860,
+    "cum_return_pct": 125.35,
+    "ann_return_pct": 11.64,
+    "ann_vol_pct": 17.5,
+    "sharpe": 0.67,
+    "max_dd_pct": -26.95,
+    "var95_pct": -1.72,
+    "cvar95_pct": -2.42,
+    "volatile_days": 133
+  },
+  {
+    "index": "FTSE",
+    "observations": 1860,
+    "cum_return_pct": 123.24,
+    "ann_return_pct": 11.5,
+    "ann_vol_pct": 12.64,
+    "sharpe": 0.91,
+    "max_dd_pct": -18.29,
+    "var95_pct": -1.25,
+    "cvar95_pct": -1.68,
+    "volatile_days": 39
+  }
+]
